@@ -17,4 +17,5 @@ End-to-end Azure data engineering project using public NHS England A&E data.
 NHS England monthly A&E Attendances and Emergency Admissions (CSV), Dec 2025 – Oct 2026.
 
 ## Progress log
-- **14 Dec 2026:** Azure for Students set up, budget alert, resource group, ADLS Gen2 storage account with bronze/silver/gold containers, first A&E file loaded to bronze, repo created.
+- **15 Dec 2026:** Azure for Students set up, budget alert, resource group, ADLS Gen2 storage account with bronze/silver/gold containers, first A&E file loaded to bronze, repo created.
+- Key Vault (RBAC permission model), first secret, Key Vault Secrets Officer and Storage Blob Data Contributor roles, switched storage access from access key to Microsoft Entra ID.
